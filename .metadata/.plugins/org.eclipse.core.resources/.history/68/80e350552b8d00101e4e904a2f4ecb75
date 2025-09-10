@@ -1,0 +1,25 @@
+package com.training.basics;
+
+public class SwitchDemo {
+
+	public static void main(String[] args) {
+String wheather="rainy";
+int x=10;
+int y=20;
+switch(wheather.toUpperCase()) {
+case "RAINY":
+	System.out.println("Rainy seassion");
+	break;
+case "summer":
+	System.out.println("summer seassion");
+	break;
+case "winter":
+	System.out.println("winter seassion");
+	break;
+
+default :
+	System.out.println("wrong seassion");
+}
+	}
+
+}

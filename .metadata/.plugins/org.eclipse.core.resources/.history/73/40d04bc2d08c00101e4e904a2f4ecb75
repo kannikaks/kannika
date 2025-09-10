@@ -1,0 +1,17 @@
+package com.training.basics;
+
+public class Ternary {
+
+	public static void main(String[] args) {
+		int a=10;
+		int b=20;
+String result=(a>b)?"a greater than b" : "b greater than a";
+System.out.println(result);
+
+String name="annika";
+String k="k";
+boolean value=(name.startsWith(k)?true:false);
+System.out.println(value);
+	}
+
+}

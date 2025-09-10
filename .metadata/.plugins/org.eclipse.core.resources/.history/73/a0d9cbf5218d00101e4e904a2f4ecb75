@@ -1,0 +1,22 @@
+package com.training.basics;
+
+public class IfDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+int age=18;
+if(age>=18) {
+	System.out.println("Eligible to vote");
+}
+else{
+	System.out.println("not Eligible to vote");
+}
+
+int m1=40;
+int m2=45;
+int m3=70;
+int sum=m1+m2+m3/3;
+System.out.println(sum);
+	}
+
+}
