@@ -1,0 +1,16 @@
+package com.oops.basics;
+
+public class Student {
+
+	String studentName;
+	String department;
+	Student(String name, String dept){
+		studentName=name;
+		department=dept;
+	}
+	
+	void getDetails() {
+		System.out.println("Name :" +studentName);
+		System.out.println("Dept :" +department);
+	}
+}

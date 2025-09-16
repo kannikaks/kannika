@@ -1,0 +1,19 @@
+package com.oops.basics;
+
+public class EmployeeClass {
+String empName;
+int empId;
+double salary;
+
+//	
+//EmployeeClass employeeClass3  =employeeClass2;
+//System.out.println("Employee Id: " +employeeClass3.empId);
+//System.out.println("Employee Salary: " +employeeClass3.salary);
+//
+//employeeClass2=null;
+//System.out.println("Employee Id: " +employeeClass2.empId);
+//System.out.println("Employee Salary: " +employeeClass3.salary);
+	
+	
+
+}

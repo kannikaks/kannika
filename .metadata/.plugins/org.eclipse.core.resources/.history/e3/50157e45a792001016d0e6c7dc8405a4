@@ -1,0 +1,13 @@
+package com.oops.basics;
+
+public class StudentMain {
+
+	public static void main(String[] args) {
+
+		Student studnet = new Student();
+		studnet.studentName="kannika";
+		studnet.department="CSE";
+		studnet.getDetails();
+	}
+
+}
